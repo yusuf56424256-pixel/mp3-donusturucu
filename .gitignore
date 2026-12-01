@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+Taşınabilir/
+surum/
+build/
+dist/
+*.spec
+.venv/
+motor/
+ayarlar.json
+indirilenler/
+*.mp3
+*.mp4
+ffmpeg/

@@ -1,0 +1,195 @@
+=====================================================================
+                    MP3 DÖNÜŞTÜRÜCÜ — KULLANIM KILAVUZU
+=====================================================================
+
+Bu uygulama video bağlantılarını bilgisayarına MP3 (ses) veya
+MP4 (video) olarak kaydeder.
+
+Kurulum gerekmez, internet bağlantısı dışında hiçbir şeye ihtiyacı
+yoktur. Python, ffmpeg vb. hiçbir program yüklemene gerek yok.
+
+ÖNCE OKU: Yalnızca hakkı sende olan, serbest lisanslı ya da
+indirilmesine izin verilen içerikleri indir. Kullanım sorumluluğu
+kullanıcıya aittir (en alttaki YASAL NOT bölümüne bak).
+
+
+---------------------------------------------------------------------
+ 1) BAŞKA BİR BİLGİSAYARA TAŞIMA
+---------------------------------------------------------------------
+
+  1. "MP3 Dönüştürücü" klasörünün TAMAMINI flash belleğe kopyala.
+  2. Diğer bilgisayarda bu klasörü istediğin bir yere kopyala
+     (örneğin Belgeler veya Masaüstü). Flash bellekten de çalışır,
+     ama bilgisayara kopyalarsan daha hızlı açılır.
+  3. Klasörün içindeki "MP3 Dönüştürücü.exe" dosyasına çift tıkla.
+
+  ÖNEMLİ: Klasörün içindeki dosyaları silme, ayırma, yerini değiştirme.
+  Exe dosyası tek başına çalışmaz; "_internal" ve "ffmpeg" klasörleri
+  onun yanında durmalıdır.
+
+  Masaüstüne kısayol koymak için:
+    "MP3 Dönüştürücü.exe" üzerine sağ tıkla
+    -> (Windows 11'de önce "Diğer seçenekleri göster")
+    -> Gönder -> Masaüstü (kısayol oluştur)
+
+  İLK AÇILIŞTA MAVİ BİR UYARI ÇIKARSA:
+    "Windows bilgisayarınızı korudu" yazan bir pencere çıkabilir.
+    Bunun sebebi uygulamanın ücretli bir dijital imzası olmamasıdır.
+      -> "Ek bilgi" yazısına tıkla
+      -> "Yine de çalıştır" butonuna tıkla
+    Bu uyarı sadece bir kez çıkar.
+
+
+---------------------------------------------------------------------
+ 2) NASIL KULLANILIR?
+---------------------------------------------------------------------
+
+  1. Kaydetmek istediğin videonun adresini (bağlantısını) kopyala.
+  2. Uygulamadaki "Video bağlantıları" kutusuna yapıştır (Ctrl+V).
+     Birden fazla bağlantı varsa her birini ayrı satıra yapıştır.
+  3. "Sadece ses" veya "Video" seç.
+  4. "İndir" butonuna bas (ya da klavyede Ctrl+Enter).
+  5. Bitince "Klasörü aç" butonuyla kaydedilen dosyaları görebilirsin.
+
+  Vazgeçersen "İptal" butonuna bas. Yarım kalan dosyalar otomatik
+  silinir, daha önce bitmiş olanlar silinmez.
+
+
+---------------------------------------------------------------------
+ 3) DOSYALAR NEREYE KAYDEDİLİR?
+---------------------------------------------------------------------
+
+  Varsayılan olarak:  Müzik  ->  "MP3 Dönüştürücü" klasörü
+
+  Başka bir yere kaydetmek istersen "Kayıt klasörü" yanındaki
+  "Seç…" butonuna bas. Seçimin bir sonraki açılışta hatırlanır.
+
+
+---------------------------------------------------------------------
+ 4) SEÇENEKLER NE İŞE YARAR?
+---------------------------------------------------------------------
+
+  SADECE SES — Dosya türleri:
+    mp3   En yaygın ses biçimi, her cihazda çalışır. (Önerilen)
+    m4a   iPhone / Apple cihazlar için iyi, mp3'ten biraz daha kaliteli.
+    opus  Küçük boyut, yüksek kalite; eski cihazlarda açılmayabilir.
+    flac  Kayıpsız, dosya boyutu büyük. Arşiv için.
+    wav   Sıkıştırmasız, çok büyük. Ses düzenleme programları için.
+
+  Ses kalitesi (kbps): Sayı büyüdükçe kalite ve dosya boyutu artar.
+    320 en iyisidir. Telefonda yer azsa 192 da gayet iyidir.
+
+  VIDEO — Dosya türleri:
+    mp4   Her yerde çalışır (telefon, TV, bilgisayar). (Önerilen)
+    mkv   Bazı TV'ler ve telefonlar açamayabilir.
+
+  Çözünürlük: Videonun netliği. 1080p "Full HD"dir.
+    "En iyi" seçilirse videonun en yüksek kalitesi (4K'ya kadar) iner,
+    ama dosya çok büyük olabilir.
+
+  Oynatma listesinin tamamını indir:
+    Bir oynatma listesindeki bir videonun bağlantısını yapıştırırsan,
+    bu kutu işaretliyse listedeki TÜM videolar iner.
+    İşaretli değilse sadece o video iner.
+
+  Kapak resmini ekle:
+    Telefonda / müzik çalarda dosyanın resmi görünür.
+
+  Başlık / sanatçı bilgisini ekle:
+    Müzik çalarda başlık ve sanatçı adı doğru görünür.
+
+  Uyumlu video (H.264):
+    İşaretli kalsın. Videonun her cihazda açılmasını sağlar.
+    (İşareti kaldırırsan bazı videolarda daha yüksek kalite gelir,
+    ama eski cihazlarda açılmayabilir.)
+
+  Altyazıları göm:
+    Videoda Türkçe veya İngilizce altyazı varsa video dosyasına ekler.
+    Video oynatıcıdan altyazıyı açıp kapatabilirsin.
+
+  Sadece bir kısmını al:
+    Videonun tamamı yerine bir parçasını indirir.
+    Örnek: başlangıç 1:05, bitiş 1:45 -> sadece o 40 saniye iner.
+    Sadece başlangıç yazarsan oradan sonuna kadar iner.
+    İkisini de boş bırakırsan videonun tamamı iner.
+
+
+---------------------------------------------------------------------
+ 5) OTOMATİK GÜNCELLEME
+---------------------------------------------------------------------
+
+  Video siteleri zaman zaman değişiklik yapar ve bu yüzden indirme
+  bir süre çalışmayabilir. Uygulama bunu kendisi halleder:
+
+  - Her açılışta internetten indirme motorunun (yt-dlp) yeni sürümü
+    olup olmadığına bakar.
+  - Varsa arka planda indirir. Alttaki kutuda
+    "İndirme motoru güncellendi" yazısını görürsün.
+  - Uygulamayı kapatıp tekrar açınca yeni sürüm devreye girer.
+
+  Senin bir şey yapmana gerek yok. Güncellemeler uygulama klasöründeki
+  "motor" klasörüne kaydedilir; o klasörü silersen uygulama kendi
+  içindeki eski sürüme döner ve tekrar indirir.
+
+  Pencerenin başlığındaki "motor" yazısı hangi sürümü kullandığını
+  gösterir.
+
+
+---------------------------------------------------------------------
+ 6) SORUN ÇÖZME
+---------------------------------------------------------------------
+
+  İndirme "HATA" veriyor:
+    1. İnternet bağlantını kontrol et.
+    2. Uygulamayı kapatıp yeniden aç (güncelleme gelmiş olabilir).
+    3. Hâlâ olmuyorsa bir iki gün sonra tekrar dene; site bir
+       değişiklik yapmışsa düzeltmenin yayınlanması biraz sürebilir.
+
+  Bazı videolar hiç inmiyor:
+    Özel (gizli) videolar, yaş sınırlı videolar, canlı yayınlar,
+    üyelere özel ve kopya korumalı (DRM) içerikler indirilemez.
+
+  Antivirüs programı uyarı veriyor:
+    Bu tür bağımsız çalışan programlar bazen yanlışlıkla şüpheli
+    görülebilir. Uygulamaya izin vermen gerekebilir.
+
+  Uygulama çok yavaş açılıyor:
+    Flash bellekten çalıştırıyorsan klasörü bilgisayara kopyala.
+
+  Dosya adında garip karakterler var:
+    Windows dosya adlarında bazı işaretlere ( \ / : * ? " < > | )
+    izin vermediği için bunlar benzer karakterlerle değiştirilir.
+
+
+---------------------------------------------------------------------
+ 7) KLASÖRDE NELER VAR?
+---------------------------------------------------------------------
+
+  MP3 Dönüştürücü.exe   Uygulamanın kendisi (buna çift tıkla)
+  _internal\            Uygulamanın çalışması için gerekli dosyalar
+  ffmpeg\               Ses/video dönüştürme programı (GPL-3.0)
+  motor\                Otomatik güncellemeler (ilk güncellemede oluşur)
+  ayarlar.json          Son seçtiğin ayarlar (ilk indirmede oluşur)
+  BENİOKU.txt           Bu dosya
+  LICENSE               Lisans metni (GNU GPL v3)
+
+
+---------------------------------------------------------------------
+ LİSANS
+---------------------------------------------------------------------
+
+  Ücretsizdir ve GNU GPL v3 lisansıyla dağıtılır. Kaynak kodu:
+  https://github.com/yusuf56424256-pixel/mp3-donusturucu
+
+  Program OLDUĞU GİBİ sunulur, hiçbir garanti verilmez.
+
+
+---------------------------------------------------------------------
+ YASAL NOT
+---------------------------------------------------------------------
+
+  Telif hakkıyla korunan içerikleri izinsiz indirmek sitelerin
+  kullanım koşullarına ve yasalara aykırı olabilir. Uygulamayı
+  kişisel kullanım için; hakkı sende olan, serbest lisanslı veya
+  indirilmesine izin verilen içeriklerle kullan. Kullanım sorumluluğu
+  tamamen kullanıcıya aittir.
