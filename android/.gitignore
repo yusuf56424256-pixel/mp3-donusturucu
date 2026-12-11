@@ -1,0 +1,12 @@
+.gradle/
+build/
+.idea/
+.kotlin/
+*.iml
+local.properties
+# İmza anahtarı ve şifreleri asla GitHub'a gitmez
+keystore.properties
+imza/
+*.jks
+*.keystore
+surum/

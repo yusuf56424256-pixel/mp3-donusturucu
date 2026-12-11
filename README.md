@@ -14,6 +14,10 @@ Video bağlantılarını MP3 (ses) veya MP4 (video) olarak kaydeden, ücretsiz v
 
 Ayrıntılı kullanım: [BENİOKU.txt](BENİOKU.txt)
 
+### Android
+
+Telefon sürümü de var: [Releases](https://github.com/yusuf56424256-pixel/mp3-donusturucu/releases) sayfasından `MP3-Donusturucu-arm64-v8a.apk` dosyasını telefona indirip kurun (Android 8.0 ve üstü; çok eski 32 bit telefonlar için `armeabi-v7a`). Google Play'de yoktur. Kaynak kodu ve ayrıntılar: [android/](android/README.md)
+
 ## Özellikler
 
 - Ses: mp3, m4a, opus, flac, wav (128–320 kbps)
